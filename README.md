@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋, I'm KairoX</h1>
+<h3 align="center">A passionate developer who loves turning ideas into code</h3>
 
-<!--
-**ItzKairoX/ItzKairoX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+- 🔭 Currently working on exciting personal projects
+- 🌱 Always learning and exploring new technologies
+- 💬 Ask me about anything tech-related
+- ⚡ Fun fact: I enjoy solving problems as much as I enjoy building things
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<p align="center">⭐ From <a href="https://github.com/ItzKairoX">ItzKairoX</a> --> Thanks for stopping by!</p>
